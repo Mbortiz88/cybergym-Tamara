@@ -13,7 +13,7 @@
     />
     <meta name="apple-mobile-web-app-title" content="Tamara Fitness" />
     <meta name="theme-color" content="#040814" />
-    <title>Tamara Gomes Fitness • CyberHUD v3.0</title>
+    <title>Tamara Gomes Fitness • CyberHUD v3.1</title>
     <link rel="manifest" href="manifest.json" />
     <link rel="apple-touch-icon" href="icon-512.jpg" />
     <link rel="icon" type="image/jpeg" href="icon-512.jpg" />
@@ -40,7 +40,7 @@
           <span class="brand-icon">⚡</span>
           <h1>TAMARA GOMES <span>FITNESS</span></h1>
         </div>
-        <div class="brand-sub">CYBERHUD V3.0 // CLOUD + CHECK-IN</div>
+        <div class="brand-sub">CYBERHUD V3.1 // CLOUD + CHECK-IN</div>
         <div class="header-laser-bar"></div>
       </header>
 
@@ -64,7 +64,7 @@
 
         <div class="quick-status-card">
           <div class="status-row">
-            <span class="status-label">SESSÕES CONCLUÍDAS</span>
+            <span class="status-label" id="homeSessionsLabel">SESSÕES CONCLUÍDAS (2026)</span>
             <span class="status-val" id="homeTotalSessions">0</span>
           </div>
           <div class="status-row">
@@ -393,7 +393,7 @@
 
         <div class="kpi-grid kpi-grid-3">
           <div class="kpi-card">
-            <span class="kpi-label">CHECK-INS</span>
+            <span class="kpi-label" id="kpiWorkoutsLabel">CHECK-INS 2026</span>
             <span class="kpi-value" id="kpiWorkouts">0</span>
           </div>
           <div class="kpi-card">
@@ -636,6 +636,11 @@
           <div id="measuresHistoryList" class="history-list"></div>
         </div>
 
+        <div class="panel-card" id="pastSeasonsCard" style="display: none">
+          <div class="panel-title">🏆 TEMPORADAS ANTERIORES (HISTÓRICO ANUAL)</div>
+          <div id="pastSeasonsList" class="history-list"></div>
+        </div>
+
         <div class="panel-card">
           <div class="panel-title">HISTÓRICO DE TREINOS &amp; CHECK-INS</div>
           <div id="workoutHistoryList" class="history-list"></div>
@@ -735,6 +740,6 @@
     <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
     <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth-compat.js"></script>
     <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore-compat.js"></script>
-    <script src="script.js?v=3.0.0"></script>
+    <script src="script.js?v=3.1.0"></script>
   </body>
 </html>
